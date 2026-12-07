@@ -10,7 +10,7 @@ cargo-fuzz = true
 
 [dependencies]
 libfuzzer-sys = "0.4"
-qeys_vault = { path = "host" }
+qeys_vault = { path = "host", package = "qeys-vault-fuzz-host" }
 solana-falcon512 = "=0.2.1"
 mollusk-svm = "=0.17.1"
 mollusk-svm-programs-token = "=0.17.1"

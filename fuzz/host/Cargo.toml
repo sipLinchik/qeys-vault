@@ -1,6 +1,7 @@
 # Host (x86) build of the program's own source for native fuzzing. The on-chain build is ../Cargo.toml.
+# Not named qeys_vault: solana-verify finds the program by that name and must not pick this crate.
 [package]
-name = "qeys_vault"
+name = "qeys-vault-fuzz-host"
 version = "0.1.0"
 edition = "2021"
 publish = false

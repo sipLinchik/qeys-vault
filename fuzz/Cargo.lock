@@ -1603,7 +1603,7 @@ dependencies = [
  "libfuzzer-sys",
  "mollusk-svm",
  "mollusk-svm-programs-token",
- "qeys_vault",
+ "qeys-vault-fuzz-host",
  "sha2 0.10.9",
  "solana-account",
  "solana-falcon512",
@@ -1613,7 +1613,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "qeys_vault"
+name = "qeys-vault-fuzz-host"
 version = "0.1.0"
 dependencies = [
  "pinocchio",
