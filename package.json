@@ -1,0 +1,27 @@
+{
+  "name": "qeys-vault",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "cargo build-sbf --arch v3",
+    "test": "node --test --test-concurrency=1 tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@noble/hashes": "^2.4.0",
+    "@noble/post-quantum": "=0.7.1",
+    "@scure/bip39": "^2.4.0",
+    "@solana/web3.js": "^1.99.0"
+  },
+  "devDependencies": {
+    "@solana/kit": "^8.0.0",
+    "@solana/spl-token": "^0.4.15",
+    "litesvm": "1.6.3"
+  },
+  "exports": {
+    "./sdk": {
+      "types": "./sdk/qeys-vault.d.ts",
+      "default": "./sdk/qeys-vault.mjs"
+    }
+  }
+}

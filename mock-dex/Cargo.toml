@@ -1,0 +1,23 @@
+[package]
+name = "qeys_mock_dex"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Devnet/test-only swap pool for Qeys Trade (stands in for Jupiter, which is mainnet-only). Fixed rate given by the caller; evil modes for tests."
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+pinocchio = { version = "0.11.2", default-features = false, features = ["cpi", "copy"] }
+
+[profile.release]
+overflow-checks = true
+lto = "fat"
+codegen-units = 1
+opt-level = "s"
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(target_os, values("solana"))'] }
+
+[workspace]

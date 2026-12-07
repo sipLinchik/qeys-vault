@@ -1,0 +1,51 @@
+# cargo-fuzz targets for the Qeys Vault program. Commands: ./README.md
+[package]
+name = "qeys-vault-fuzz"
+version = "0.0.0"
+publish = false
+edition = "2021"
+
+[package.metadata]
+cargo-fuzz = true
+
+[dependencies]
+libfuzzer-sys = "0.4"
+qeys_vault = { path = "host" }
+solana-falcon512 = "=0.2.1"
+mollusk-svm = "=0.17.1"
+mollusk-svm-programs-token = "=0.17.1"
+solana-account = "5"
+solana-pubkey = { version = "4.1", features = ["curve25519"] }
+solana-instruction = "4"
+solana-program-error = "3"
+sha2 = "0.10"
+
+[patch.crates-io]
+solana-shake = { path = "../vendor/solana-shake" }
+
+[profile.release]
+debug = 1
+overflow-checks = true
+
+[workspace]
+
+[[bin]]
+name = "falcon_verify"
+path = "fuzz_targets/falcon_verify.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "qey_pubkey"
+path = "fuzz_targets/qey_pubkey.rs"
+test = false
+doc = false
+bench = false
+
+[[bin]]
+name = "ix_process"
+path = "fuzz_targets/ix_process.rs"
+test = false
+doc = false
+bench = false
