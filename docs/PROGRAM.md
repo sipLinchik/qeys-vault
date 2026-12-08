@@ -205,9 +205,7 @@ Threats considered and how they are closed (each has a test in `program/tests/va
 16. **Arithmetic** — `overflow-checks = true` for our crate; fee math in u128.
 17. **CPI depth / reentrancy** — only System and Token CPIs, no callbacks. Token-2022 mints with transfer hooks are not supported (CPI fails, funds stay).
 
-Known limits / trust assumptions:
-- **Upgrade authority can replace the program** — the main trust assumption in beta. Plan (BRIEF #11): separate project key at mainnet launch, then Squads multisig before dropping "beta".
-- Lost phone **and** stolen seed at the same time: the attacker can run the timelock path and the owner can only cancel with the wallet (attacker can re-request) — inherent to "wallet + second factor or timelock".
-- TVL cap is SOL-only on-chain (see above); USD caps and tier vault limits are off-chain.
-- `config` is writable in deposit/withdraw (TVL counter, drain counter): all vaults serialize on it. Fine at MVP scale (~60 Falcon withdrawals per block); can be sharded later.
-- No `close_vault` yet (vault rent 0.0065 SOL stays) — candidate for a later upgrade.
+Design notes:
+- **Upgrade authority:** the Qeys project key `3TfMpv8iAZmWHWM1NRVtstWhXyatjDmK8gciucriMQFK` (shown in the program's ProgramData on any explorer). The mainnet build is verified from this repository (OtterSec).
+- TVL cap is SOL-only on-chain (see above); USD caps and tier vault limits are enforced off-chain.
+- `config` is writable in deposit/withdraw (TVL counter, drain counter): all vaults serialize on it, ~60 Falcon withdrawals per block; it can be sharded in an upgrade.

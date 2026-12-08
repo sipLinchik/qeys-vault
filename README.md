@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <a href="https://solscan.io/account/Gj514mJKdqSgdP1QwC47r9gLtmKLhX8d63h8i2zN3vLy"><img alt="Solana mainnet" src="https://img.shields.io/badge/Solana-mainnet--beta-9945FF?logo=solana&logoColor=white"></a>
-  <a href="https://verify.osec.io/status/Gj514mJKdqSgdP1QwC47r9gLtmKLhX8d63h8i2zN3vLy"><img alt="OtterSec verified build" src="https://img.shields.io/badge/OtterSec-verified%20build-2ea44f?logo=checkmarx&logoColor=white"></a>
-  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue"></a>
-  <img alt="Rust" src="https://img.shields.io/badge/Rust-sbpf%20v3-000000?logo=rust&logoColor=white">
-  <a href="https://github.com/anza-xyz/pinocchio"><img alt="Pinocchio 0.11" src="https://img.shields.io/badge/pinocchio-0.11-6E56CF"></a>
-  <a href="tests/"><img alt="Tests: 115 passing (LiteSVM)" src="https://img.shields.io/badge/tests-115%20passing%20(LiteSVM)-2ea44f"></a>
-  <img alt="Beta, not externally audited" src="https://img.shields.io/badge/status-beta%20%C2%B7%20not%20externally%20audited-orange">
+  <a href="https://solscan.io/account/Gj514mJKdqSgdP1QwC47r9gLtmKLhX8d63h8i2zN3vLy"><img alt="Solana mainnet" src="https://img.shields.io/badge/Solana-mainnet--beta-0b1850?logo=solana&logoColor=white"></a>
+  <a href="https://verify.osec.io/status/Gj514mJKdqSgdP1QwC47r9gLtmKLhX8d63h8i2zN3vLy"><img alt="OtterSec verified build" src="https://img.shields.io/badge/OtterSec-verified%20build-5384e2?logo=checkmarx&logoColor=white"></a>
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-1a3380"></a>
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-sbpf%20v3-0b1850?logo=rust&logoColor=white">
+  <a href="https://github.com/anza-xyz/pinocchio"><img alt="Pinocchio 0.11" src="https://img.shields.io/badge/pinocchio-0.11-1a3380"></a>
+  <a href="tests/"><img alt="Tests: 115 passing (LiteSVM)" src="https://img.shields.io/badge/tests-115%20passing%20(LiteSVM)-5384e2"></a>
+  <img alt="Status: beta" src="https://img.shields.io/badge/status-beta-9db8f2?labelColor=0b1850">
 </p>
 
 # Qeys Vault
@@ -24,6 +24,7 @@ can cancel a timelocked request that was not theirs. So a thief with only the wa
 <p align="center"><img src="docs/assets/how-it-works.png" alt="How it works: wallet signs, Qey signs, program verifies both; alternative: timelock the owner can cancel" width="100%"></p>
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Inter, sans-serif','primaryColor':'#dce6fb','primaryTextColor':'#0b1850','primaryBorderColor':'#5384e2','lineColor':'#1a3380','secondaryColor':'#f4f7fe','tertiaryColor':'#ffffff','actorBkg':'#dce6fb','actorBorder':'#5384e2','actorTextColor':'#0b1850','actorLineColor':'#9db8f2','signalColor':'#1a3380','signalTextColor':'#0b1850','noteBkgColor':'#f4f7fe','noteBorderColor':'#9db8f2','noteTextColor':'#0b1850','sequenceNumberColor':'#ffffff'}}}%%
 sequenceDiagram
     actor U as Owner (wallet)
     participant P as Qey (phone, Falcon-512)
@@ -123,11 +124,11 @@ Full instruction list, accounts and errors: [`docs/PROGRAM.md`](docs/PROGRAM.md)
 
 ## Security
 
-- **Beta, not externally audited.** Internal review: [`docs/PROGRAM.md`](docs/PROGRAM.md#internal-security-review).
-- Report vulnerabilities privately: [`SECURITY.md`](SECURITY.md).
-- **Who can upgrade it.** During the beta the upgrade authority is a separate Qeys project key. Before "beta" is dropped
-  it moves to a Squads multisig (at least 2 of 3 signers) with a time lock on upgrades. Current holder: Solscan, or
-  the Honest note on [getqeys.com/honest](https://getqeys.com/honest).
+- **Verified build** by OtterSec: [verify.osec.io](https://verify.osec.io/status/Gj514mJKdqSgdP1QwC47r9gLtmKLhX8d63h8i2zN3vLy).
+- **Internal security review:** [`docs/PROGRAM.md`](docs/PROGRAM.md#internal-security-review).
+- **Report vulnerabilities** privately: [`SECURITY.md`](SECURITY.md).
+- **Who can update the program:** the upgrade authority is the Qeys project key
+  `3TfMpv8iAZmWHWM1NRVtstWhXyatjDmK8gciucriMQFK` ([Solscan](https://solscan.io/account/Gj514mJKdqSgdP1QwC47r9gLtmKLhX8d63h8i2zN3vLy)).
 
 ## Links
 
