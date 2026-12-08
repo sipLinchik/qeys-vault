@@ -132,7 +132,7 @@ Full instruction list, accounts and errors: [`docs/PROGRAM.md`](docs/PROGRAM.md)
 
 ## Links
 
-[getqeys.com](https://getqeys.com) · [docs.getqeys.com](https://docs.getqeys.com) · mirror: [git.getqeys.com/qeys-vault](https://git.getqeys.com/qeys-vault)
+[getqeys.com](https://getqeys.com) · [docs.getqeys.com](https://docs.getqeys.com) · X: [@getqeys](https://x.com/getqeys) · mirror: [git.getqeys.com/qeys-vault](https://git.getqeys.com/qeys-vault)
 
 ## License
 
