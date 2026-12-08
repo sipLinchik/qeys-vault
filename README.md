@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="https://solscan.io/account/Gj514mJKdqSgdP1QwC47r9gLtmKLhX8d63h8i2zN3vLy"><img alt="Solana mainnet" src="https://img.shields.io/badge/Solana-mainnet--beta-0b1850?logo=solana&logoColor=white"></a>
-  <a href="https://verify.osec.io/status/Gj514mJKdqSgdP1QwC47r9gLtmKLhX8d63h8i2zN3vLy"><img alt="OtterSec verified build" src="https://img.shields.io/badge/OtterSec-verified%20build-5384e2?logo=checkmarx&logoColor=white"></a>
-  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-1a3380"></a>
-  <img alt="Rust" src="https://img.shields.io/badge/Rust-sbpf%20v3-0b1850?logo=rust&logoColor=white">
-  <a href="https://github.com/anza-xyz/pinocchio"><img alt="Pinocchio 0.11" src="https://img.shields.io/badge/pinocchio-0.11-1a3380"></a>
-  <a href="tests/"><img alt="Tests: 115 passing (LiteSVM)" src="https://img.shields.io/badge/tests-115%20passing%20(LiteSVM)-5384e2"></a>
+  <a href="https://solscan.io/account/Gj514mJKdqSgdP1QwC47r9gLtmKLhX8d63h8i2zN3vLy"><img alt="Solana mainnet" src="https://img.shields.io/badge/Solana-mainnet--beta-1a3380?logo=solana&logoColor=white&labelColor=0b1850"></a>
+  <a href="https://verify.osec.io/status/Gj514mJKdqSgdP1QwC47r9gLtmKLhX8d63h8i2zN3vLy"><img alt="OtterSec verified build" src="https://img.shields.io/badge/OtterSec-verified%20build-5384e2?logo=checkmarx&logoColor=white&labelColor=0b1850"></a>
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-1a3380?labelColor=0b1850"></a>
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-sbpf%20v3-1a3380?logo=rust&logoColor=white&labelColor=0b1850">
+  <a href="https://github.com/anza-xyz/pinocchio"><img alt="Pinocchio 0.11" src="https://img.shields.io/badge/pinocchio-0.11-1a3380?labelColor=0b1850"></a>
+  <a href="tests/"><img alt="Tests: 115 passing (LiteSVM)" src="https://img.shields.io/badge/tests-115%20passing%20(LiteSVM)-5384e2?labelColor=0b1850"></a>
   <img alt="Status: beta" src="https://img.shields.io/badge/status-beta-9db8f2?labelColor=0b1850">
 </p>
 
